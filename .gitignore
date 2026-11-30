@@ -1,0 +1,21 @@
+# Maven
+backend/target/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos locais
+.env
+.env.*
+
+# Qualquer pasta de compilação Maven
+**/target/
